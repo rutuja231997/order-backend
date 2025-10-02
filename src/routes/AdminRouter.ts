@@ -8,7 +8,7 @@ const adminRouter = express.Router();
 adminRouter.post('/signup', adminController.signUp);
 adminRouter.post('/signin', adminController.signIn);
 adminRouter.post("/logout", authMiddleware, adminController.logOut)
-adminRouter.post("/forgotPassword", authMiddleware, adminController.forgotPassword)
+// adminRouter.post("/forgotPassword", authMiddleware, adminController.forgotPassword)
 
 adminRouter.get('/orders', authMiddleware, adminController.allOrders);
 adminRouter.get('/ordersbyfilter', authMiddleware, adminController.filterOrders);

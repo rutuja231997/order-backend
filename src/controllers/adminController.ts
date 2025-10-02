@@ -113,9 +113,9 @@ const signIn = catchAsync(async(req: Request, res: Response, next:NextFunction)=
         })
 })
 
-const forgotPassword = catchAsync(async(req:Request, res:Response, next:NextFunction)=>{
+// const forgotPassword = catchAsync(async(req:Request, res:Response, next:NextFunction)=>{
     
-})
+// })
 
 const allOrders = catchAsync(async(req: Request, res:Response, next:NextFunction)=>{
     const adminPayload = req.admin as JwtPayload;
@@ -351,4 +351,4 @@ const logOut = catchAsync(async(req:Request, res:Response, next:NextFunction)=>{
 
 })
 
-export default {signUp, signIn, allOrders, filterOrders, editOrder, deleteOrder, getAdmin, logOut, forgotPassword}
+export default {signUp, signIn, allOrders, filterOrders, editOrder, deleteOrder, getAdmin, logOut}
